@@ -56,3 +56,10 @@ Environnement node.js, .js
       • L (L-shape facing right): Orange
 - [ ] Pieces order (7-bag randomizer system)
 - [ ] Scoring system
+
+### Thoughts
+- [ ] Records for hightest scores, each player(user name) can have at more 1 record
+- [ ] Each time before a game, user enters user name, allows to use a name already existing
+- [ ] Add a button for BEGIN/READY?
+- [ ] No Login/Authnz
+- [ ] Maximum 2 players
